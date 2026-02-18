@@ -1,0 +1,19 @@
+[remap]
+
+importer="texture_atlas"
+type="Texture"
+path="res://.import/0024.png-643d373870b389729e35f6bdc7fa0848.res"
+group_file="res://assets/textures/jumpscares/atlas/chicaAtlas2.png"
+valid=true
+[deps]
+
+
+source_file="res://assets/textures/jumpscares/chica/0024.png"
+dest_files=[ "res://.import/0024.png-643d373870b389729e35f6bdc7fa0848.res" ]
+
+[params]
+
+atlas_file="res://assets/textures/jumpscares/atlas/chicaAtlas2.png"
+import_mode=0
+crop_to_region=false
+trim_alpha_border_from_region=true

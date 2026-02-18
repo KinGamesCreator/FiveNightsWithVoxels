@@ -1,0 +1,141 @@
+[gd_resource type="SpriteFrames" load_steps=107 format=2]
+
+[ext_resource path="res://assets/textures/jumpscares/foxy/0002.png" type="Texture" id=1]
+[ext_resource path="res://assets/textures/jumpscares/foxy/0001.png" type="Texture" id=2]
+[ext_resource path="res://assets/textures/jumpscares/foxy/0019.png" type="Texture" id=3]
+[ext_resource path="res://assets/textures/jumpscares/chica/0006.png" type="Texture" id=4]
+[ext_resource path="res://assets/textures/jumpscares/freddy/0002.png" type="Texture" id=5]
+[ext_resource path="res://assets/textures/jumpscares/chica/0001.png" type="Texture" id=6]
+[ext_resource path="res://assets/textures/jumpscares/chica/0003.png" type="Texture" id=7]
+[ext_resource path="res://assets/textures/jumpscares/freddy/0005.png" type="Texture" id=8]
+[ext_resource path="res://assets/textures/jumpscares/freddy/0007.png" type="Texture" id=9]
+[ext_resource path="res://assets/textures/jumpscares/chica/0002.png" type="Texture" id=10]
+[ext_resource path="res://assets/textures/jumpscares/chica/0012.png" type="Texture" id=11]
+[ext_resource path="res://assets/textures/jumpscares/freddy/0009.png" type="Texture" id=12]
+[ext_resource path="res://assets/textures/jumpscares/freddy/0012.png" type="Texture" id=13]
+[ext_resource path="res://assets/textures/jumpscares/freddy/0011.png" type="Texture" id=14]
+[ext_resource path="res://assets/textures/jumpscares/chica/0005.png" type="Texture" id=15]
+[ext_resource path="res://assets/textures/jumpscares/chica/0004.png" type="Texture" id=16]
+[ext_resource path="res://assets/textures/jumpscares/chica/0007.png" type="Texture" id=17]
+[ext_resource path="res://assets/textures/jumpscares/chica/0008.png" type="Texture" id=18]
+[ext_resource path="res://assets/textures/jumpscares/chica/0010.png" type="Texture" id=19]
+[ext_resource path="res://assets/textures/jumpscares/foxy/0011.png" type="Texture" id=20]
+[ext_resource path="res://assets/textures/jumpscares/chica/0011.png" type="Texture" id=21]
+[ext_resource path="res://assets/textures/jumpscares/foxy/0020.png" type="Texture" id=22]
+[ext_resource path="res://assets/textures/jumpscares/foxy/0008.png" type="Texture" id=23]
+[ext_resource path="res://assets/textures/jumpscares/foxy/0012.png" type="Texture" id=24]
+[ext_resource path="res://assets/textures/jumpscares/foxy/0021.png" type="Texture" id=25]
+[ext_resource path="res://assets/textures/jumpscares/chica/0009.png" type="Texture" id=26]
+[ext_resource path="res://assets/textures/jumpscares/chica/0013.png" type="Texture" id=27]
+[ext_resource path="res://assets/textures/jumpscares/foxy/0010.png" type="Texture" id=28]
+[ext_resource path="res://assets/textures/jumpscares/foxy/0024.png" type="Texture" id=29]
+[ext_resource path="res://assets/textures/jumpscares/freddy/0015.png" type="Texture" id=30]
+[ext_resource path="res://assets/textures/jumpscares/freddy/0013.png" type="Texture" id=31]
+[ext_resource path="res://assets/textures/jumpscares/freddy/0017.png" type="Texture" id=32]
+[ext_resource path="res://assets/textures/jumpscares/chica/0014.png" type="Texture" id=33]
+[ext_resource path="res://assets/textures/jumpscares/foxy/0006.png" type="Texture" id=34]
+[ext_resource path="res://assets/textures/jumpscares/chica/0021.png" type="Texture" id=35]
+[ext_resource path="res://assets/textures/jumpscares/foxy/0003.png" type="Texture" id=36]
+[ext_resource path="res://assets/textures/jumpscares/freddy/0003.png" type="Texture" id=37]
+[ext_resource path="res://assets/textures/jumpscares/chica/0020.png" type="Texture" id=38]
+[ext_resource path="res://assets/textures/jumpscares/freddy/0016.png" type="Texture" id=39]
+[ext_resource path="res://assets/textures/jumpscares/foxy/0004.png" type="Texture" id=40]
+[ext_resource path="res://assets/textures/jumpscares/chica/0016.png" type="Texture" id=41]
+[ext_resource path="res://assets/textures/jumpscares/freddy/0014.png" type="Texture" id=42]
+[ext_resource path="res://assets/textures/jumpscares/chica/0017.png" type="Texture" id=43]
+[ext_resource path="res://assets/textures/jumpscares/chica/0015.png" type="Texture" id=44]
+[ext_resource path="res://assets/textures/jumpscares/freddy/0008.png" type="Texture" id=45]
+[ext_resource path="res://assets/textures/jumpscares/chica/0018.png" type="Texture" id=46]
+[ext_resource path="res://assets/textures/jumpscares/freddy/0004.png" type="Texture" id=47]
+[ext_resource path="res://assets/textures/jumpscares/freddy/0006.png" type="Texture" id=48]
+[ext_resource path="res://assets/textures/jumpscares/chica/0019.png" type="Texture" id=49]
+[ext_resource path="res://assets/textures/jumpscares/freddy/0010.png" type="Texture" id=50]
+[ext_resource path="res://assets/textures/jumpscares/foxy/0016.png" type="Texture" id=51]
+[ext_resource path="res://assets/textures/jumpscares/chica/0022.png" type="Texture" id=52]
+[ext_resource path="res://assets/textures/jumpscares/freddy/0018.png" type="Texture" id=53]
+[ext_resource path="res://assets/textures/jumpscares/freddy/0019.png" type="Texture" id=54]
+[ext_resource path="res://assets/textures/jumpscares/freddy/0001.png" type="Texture" id=55]
+[ext_resource path="res://assets/textures/jumpscares/chica/0023.png" type="Texture" id=56]
+[ext_resource path="res://assets/textures/jumpscares/freddy/0024.png" type="Texture" id=57]
+[ext_resource path="res://assets/textures/jumpscares/foxy/0007.png" type="Texture" id=58]
+[ext_resource path="res://assets/textures/jumpscares/foxy/0014.png" type="Texture" id=59]
+[ext_resource path="res://assets/textures/jumpscares/freddy/0022.png" type="Texture" id=60]
+[ext_resource path="res://assets/textures/jumpscares/freddy/0020.png" type="Texture" id=61]
+[ext_resource path="res://assets/textures/jumpscares/foxy/0018.png" type="Texture" id=62]
+[ext_resource path="res://assets/textures/jumpscares/chica/0024.png" type="Texture" id=63]
+[ext_resource path="res://assets/textures/jumpscares/foxy/0022.png" type="Texture" id=64]
+[ext_resource path="res://assets/textures/jumpscares/bonnie/0002.png" type="Texture" id=65]
+[ext_resource path="res://assets/textures/jumpscares/bonnie/0003.png" type="Texture" id=66]
+[ext_resource path="res://assets/textures/jumpscares/bonnie/0005.png" type="Texture" id=67]
+[ext_resource path="res://assets/textures/jumpscares/bonnie/0001.png" type="Texture" id=68]
+[ext_resource path="res://assets/textures/jumpscares/bonnie/0006.png" type="Texture" id=69]
+[ext_resource path="res://assets/textures/jumpscares/bonnie/0004.png" type="Texture" id=70]
+[ext_resource path="res://assets/textures/jumpscares/bonnie/0007.png" type="Texture" id=71]
+[ext_resource path="res://assets/textures/jumpscares/bonnie/0008.png" type="Texture" id=72]
+[ext_resource path="res://assets/textures/jumpscares/bonnie/0009.png" type="Texture" id=73]
+[ext_resource path="res://assets/textures/jumpscares/bonnie/0011.png" type="Texture" id=74]
+[ext_resource path="res://assets/textures/jumpscares/bonnie/0010.png" type="Texture" id=75]
+[ext_resource path="res://assets/textures/jumpscares/bonnie/0012.png" type="Texture" id=76]
+[ext_resource path="res://assets/textures/jumpscares/bonnie/0022.png" type="Texture" id=77]
+[ext_resource path="res://assets/textures/jumpscares/bonnie/0018.png" type="Texture" id=78]
+[ext_resource path="res://assets/textures/jumpscares/bonnie/0023.png" type="Texture" id=79]
+[ext_resource path="res://assets/textures/jumpscares/bonnie/0014.png" type="Texture" id=80]
+[ext_resource path="res://assets/textures/jumpscares/bonnie/0019.png" type="Texture" id=81]
+[ext_resource path="res://assets/textures/jumpscares/bonnie/0021.png" type="Texture" id=82]
+[ext_resource path="res://assets/textures/jumpscares/bonnie/0015.png" type="Texture" id=83]
+[ext_resource path="res://assets/textures/jumpscares/bonnie/0013.png" type="Texture" id=84]
+[ext_resource path="res://assets/textures/jumpscares/bonnie/0020.png" type="Texture" id=85]
+[ext_resource path="res://assets/textures/jumpscares/foxy/0017.png" type="Texture" id=86]
+[ext_resource path="res://assets/textures/jumpscares/foxy/0013.png" type="Texture" id=87]
+[ext_resource path="res://assets/textures/jumpscares/foxy/0005.png" type="Texture" id=88]
+[ext_resource path="res://assets/textures/jumpscares/foxy/0009.png" type="Texture" id=89]
+[ext_resource path="res://assets/textures/jumpscares/freddy/0021.png" type="Texture" id=90]
+[ext_resource path="res://assets/textures/jumpscares/foxy/0015.png" type="Texture" id=91]
+[ext_resource path="res://assets/textures/jumpscares/freddy/0023.png" type="Texture" id=92]
+[ext_resource path="res://assets/textures/jumpscares/foxy/0023.png" type="Texture" id=93]
+[ext_resource path="res://assets/textures/jumpscares/bonnie/0024.png" type="Texture" id=94]
+[ext_resource path="res://assets/textures/jumpscares/bonnie/0016.png" type="Texture" id=95]
+[ext_resource path="res://assets/textures/jumpscares/bonnie/0017.png" type="Texture" id=96]
+[ext_resource path="res://assets/textures/jumpscares/gfreddy/0001.png" type="Texture" id=97]
+[ext_resource path="res://assets/textures/jumpscares/gfreddy/0003.png" type="Texture" id=98]
+[ext_resource path="res://assets/textures/jumpscares/gfreddy/0004.png" type="Texture" id=99]
+[ext_resource path="res://assets/textures/jumpscares/gfreddy/0005.png" type="Texture" id=100]
+[ext_resource path="res://assets/textures/jumpscares/gfreddy/0010.png" type="Texture" id=101]
+[ext_resource path="res://assets/textures/jumpscares/gfreddy/0008.png" type="Texture" id=102]
+[ext_resource path="res://assets/textures/jumpscares/gfreddy/0002.png" type="Texture" id=103]
+[ext_resource path="res://assets/textures/jumpscares/gfreddy/0006.png" type="Texture" id=104]
+[ext_resource path="res://assets/textures/jumpscares/gfreddy/0007.png" type="Texture" id=105]
+[ext_resource path="res://assets/textures/jumpscares/gfreddy/0009.png" type="Texture" id=106]
+
+[resource]
+animations = [ {
+"frames": [ ExtResource( 68 ), ExtResource( 65 ), ExtResource( 66 ), ExtResource( 70 ), ExtResource( 67 ), ExtResource( 69 ), ExtResource( 71 ), ExtResource( 72 ), ExtResource( 73 ), ExtResource( 75 ), ExtResource( 74 ), ExtResource( 76 ), ExtResource( 84 ), ExtResource( 80 ), ExtResource( 83 ), ExtResource( 95 ), ExtResource( 96 ), ExtResource( 78 ), ExtResource( 81 ), ExtResource( 85 ), ExtResource( 82 ), ExtResource( 77 ), ExtResource( 79 ), ExtResource( 94 ) ],
+"loop": false,
+"name": "bonnie",
+"speed": 24.0
+}, {
+"frames": [ ExtResource( 6 ), ExtResource( 10 ), ExtResource( 7 ), ExtResource( 16 ), ExtResource( 15 ), ExtResource( 4 ), ExtResource( 17 ), ExtResource( 18 ), ExtResource( 26 ), ExtResource( 19 ), ExtResource( 21 ), ExtResource( 11 ), ExtResource( 27 ), ExtResource( 33 ), ExtResource( 44 ), ExtResource( 41 ), ExtResource( 43 ), ExtResource( 46 ), ExtResource( 49 ), ExtResource( 38 ), ExtResource( 35 ), ExtResource( 52 ), ExtResource( 56 ), ExtResource( 63 ) ],
+"loop": false,
+"name": "chica",
+"speed": 24.0
+}, {
+"frames": [  ],
+"loop": true,
+"name": "default",
+"speed": 5.0
+}, {
+"frames": [ ExtResource( 2 ), ExtResource( 1 ), ExtResource( 36 ), ExtResource( 40 ), ExtResource( 88 ), ExtResource( 34 ), ExtResource( 58 ), ExtResource( 23 ), ExtResource( 89 ), ExtResource( 28 ), ExtResource( 20 ), ExtResource( 24 ), ExtResource( 87 ), ExtResource( 59 ), ExtResource( 91 ), ExtResource( 51 ), ExtResource( 86 ), ExtResource( 62 ), ExtResource( 3 ), ExtResource( 22 ), ExtResource( 25 ), ExtResource( 64 ), ExtResource( 93 ), ExtResource( 29 ) ],
+"loop": false,
+"name": "foxy",
+"speed": 24.0
+}, {
+"frames": [ ExtResource( 55 ), ExtResource( 5 ), ExtResource( 37 ), ExtResource( 47 ), ExtResource( 8 ), ExtResource( 48 ), ExtResource( 9 ), ExtResource( 45 ), ExtResource( 12 ), ExtResource( 50 ), ExtResource( 14 ), ExtResource( 13 ), ExtResource( 31 ), ExtResource( 42 ), ExtResource( 30 ), ExtResource( 39 ), ExtResource( 32 ), ExtResource( 53 ), ExtResource( 54 ), ExtResource( 61 ), ExtResource( 90 ), ExtResource( 60 ), ExtResource( 92 ), ExtResource( 57 ) ],
+"loop": false,
+"name": "freddy",
+"speed": 24.0
+}, {
+"frames": [ ExtResource( 97 ), ExtResource( 103 ), ExtResource( 98 ), ExtResource( 99 ), ExtResource( 100 ), ExtResource( 104 ), ExtResource( 105 ), ExtResource( 102 ), ExtResource( 106 ), ExtResource( 101 ) ],
+"loop": false,
+"name": "golden",
+"speed": 24.0
+} ]

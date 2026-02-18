@@ -1,0 +1,38 @@
+[remap]
+
+importer="texture"
+type="StreamTexture"
+path.s3tc="res://.import/bonnieAtlas2.png-02126957a3e05eff85ee104d7c26828e.s3tc.stex"
+path.etc2="res://.import/bonnieAtlas2.png-02126957a3e05eff85ee104d7c26828e.etc2.stex"
+path.etc="res://.import/bonnieAtlas2.png-02126957a3e05eff85ee104d7c26828e.etc.stex"
+metadata={
+"imported_formats": [ "s3tc", "etc2", "etc" ],
+"vram_texture": true
+}
+
+[deps]
+
+source_file="res://assets/textures/jumpscares/atlas/bonnieAtlas2.png"
+dest_files=[ "res://.import/bonnieAtlas2.png-02126957a3e05eff85ee104d7c26828e.s3tc.stex", "res://.import/bonnieAtlas2.png-02126957a3e05eff85ee104d7c26828e.etc2.stex", "res://.import/bonnieAtlas2.png-02126957a3e05eff85ee104d7c26828e.etc.stex" ]
+
+[params]
+
+compress/mode=2
+compress/lossy_quality=0.5
+compress/hdr_mode=0
+compress/bptc_ldr=0
+compress/normal_map=2
+flags/repeat=0
+flags/filter=true
+flags/mipmaps=false
+flags/anisotropic=false
+flags/srgb=2
+process/fix_alpha_border=false
+process/premult_alpha=false
+process/HDR_as_SRGB=false
+process/invert_color=false
+process/normal_map_invert_y=false
+stream=false
+size_limit=0
+detect_3d=false
+svg/scale=1.0

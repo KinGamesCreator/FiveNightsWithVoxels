@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+type="Mesh"
+path="res://.import/chica_cams.obj-e0ee9ebc6ed10b3a5ee4a4dff5f983b2.mesh"
+
+[deps]
+
+files=[ "res://.import/chica_cams.obj-e0ee9ebc6ed10b3a5ee4a4dff5f983b2.mesh" ]
+
+source_file="res://assets/models/animatronics/chica/chica_cams.obj"
+dest_files=[ "res://.import/chica_cams.obj-e0ee9ebc6ed10b3a5ee4a4dff5f983b2.mesh", "res://.import/chica_cams.obj-e0ee9ebc6ed10b3a5ee4a4dff5f983b2.mesh" ]
+
+[params]
+
+scale_mesh=Vector3( 1, 1, 1 )
+offset_mesh=Vector3( 0, 0, 0 )
+optimize_mesh_flags=4286
+generate_tangents=true
+vertex_cache_optimization=true
+octahedral_compression=true

@@ -1,0 +1,19 @@
+[remap]
+
+importer="texture_atlas"
+type="Texture"
+path="res://.import/0012.png-d46f02d9df208a9190fbf62aa28a7068.res"
+group_file="res://assets/textures/jumpscares/atlas/foxyAtlas1.png"
+valid=true
+[deps]
+
+
+source_file="res://assets/textures/jumpscares/foxy/0012.png"
+dest_files=[ "res://.import/0012.png-d46f02d9df208a9190fbf62aa28a7068.res" ]
+
+[params]
+
+atlas_file="res://assets/textures/jumpscares/atlas/foxyAtlas1.png"
+import_mode=0
+crop_to_region=false
+trim_alpha_border_from_region=true

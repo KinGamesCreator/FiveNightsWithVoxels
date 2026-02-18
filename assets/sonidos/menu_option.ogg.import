@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/menu_option.ogg-7d670a9536fe9af9226ebfdd25218467.oggstr"
+
+[deps]
+
+source_file="res://assets/sonidos/menu_option.ogg"
+dest_files=[ "res://.import/menu_option.ogg-7d670a9536fe9af9226ebfdd25218467.oggstr" ]
+
+[params]
+
+loop=false
+loop_offset=0

@@ -1,0 +1,52 @@
+[gd_scene load_steps=11 format=2]
+
+[ext_resource path="res://assets/textures/minimap/static/frame_6_delay-0.01s.png" type="Texture" id=1]
+[ext_resource path="res://assets/textures/minimap/static/frame_1_delay-0.01s.png" type="Texture" id=2]
+[ext_resource path="res://assets/textures/minimap/static/frame_0_delay-0.01s.png" type="Texture" id=3]
+[ext_resource path="res://assets/textures/minimap/static/frame_3_delay-0.01s.png" type="Texture" id=4]
+[ext_resource path="res://assets/textures/minimap/static/frame_2_delay-0.01s.png" type="Texture" id=5]
+[ext_resource path="res://assets/textures/minimap/static/frame_5_delay-0.01s.png" type="Texture" id=6]
+[ext_resource path="res://assets/textures/minimap/static/frame_4_delay-0.01s.png" type="Texture" id=7]
+[ext_resource path="res://assets/sonidos/static.ogg" type="AudioStream" id=8]
+[ext_resource path="res://scenes/lose/lose.gd" type="Script" id=9]
+
+[sub_resource type="AnimatedTexture" id=1]
+flags = 4
+frames = 7
+fps = 30.0
+frame_0/texture = ExtResource( 3 )
+frame_1/texture = ExtResource( 2 )
+frame_1/delay_sec = 0.0
+frame_2/texture = ExtResource( 5 )
+frame_2/delay_sec = 0.0
+frame_3/texture = ExtResource( 4 )
+frame_3/delay_sec = 0.0
+frame_4/texture = ExtResource( 7 )
+frame_4/delay_sec = 0.0
+frame_5/texture = ExtResource( 6 )
+frame_5/delay_sec = 0.0
+frame_6/texture = ExtResource( 1 )
+frame_6/delay_sec = 0.0
+
+[node name="Control" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource( 9 )
+
+[node name="menu_cinematic" type="TextureRect" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = SubResource( 1 )
+expand = true
+stretch_mode = 7
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="menu_cinematic"]
+stream = ExtResource( 8 )
+volume_db = -15.0
+autoplay = true
+
+[node name="Timer" type="Timer" parent="."]
+one_shot = true
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_Timer_timeout"]

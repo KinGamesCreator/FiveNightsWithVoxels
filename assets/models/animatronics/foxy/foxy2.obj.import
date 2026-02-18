@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+type="Mesh"
+path="res://.import/foxy2.obj-1058aee663d9f0a069615a1f9b52f3e3.mesh"
+
+[deps]
+
+files=[ "res://.import/foxy2.obj-1058aee663d9f0a069615a1f9b52f3e3.mesh" ]
+
+source_file="res://assets/models/animatronics/foxy/foxy2.obj"
+dest_files=[ "res://.import/foxy2.obj-1058aee663d9f0a069615a1f9b52f3e3.mesh", "res://.import/foxy2.obj-1058aee663d9f0a069615a1f9b52f3e3.mesh" ]
+
+[params]
+
+scale_mesh=Vector3( 1, 1, 1 )
+offset_mesh=Vector3( 0, 0, 0 )
+optimize_mesh_flags=4286
+generate_tangents=true
+vertex_cache_optimization=true
+octahedral_compression=true

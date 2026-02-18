@@ -1,0 +1,19 @@
+[remap]
+
+importer="texture_atlas"
+type="Texture"
+path="res://.import/0001.png-443237d59d262b476a89f4027a894e69.res"
+group_file="res://assets/textures/jumpscares/atlas/gfreddyAtlas.png"
+valid=true
+[deps]
+
+
+source_file="res://assets/textures/jumpscares/gfreddy/0001.png"
+dest_files=[ "res://.import/0001.png-443237d59d262b476a89f4027a894e69.res" ]
+
+[params]
+
+atlas_file="res://assets/textures/jumpscares/atlas/gfreddyAtlas.png"
+import_mode=0
+crop_to_region=false
+trim_alpha_border_from_region=true

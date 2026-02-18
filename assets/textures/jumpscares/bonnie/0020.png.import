@@ -1,0 +1,19 @@
+[remap]
+
+importer="texture_atlas"
+type="Texture"
+path="res://.import/0020.png-5eb4cc08380866c975a88326b3a7f3f1.res"
+group_file="res://assets/textures/jumpscares/atlas/bonnieAtlas2.png"
+valid=true
+[deps]
+
+
+source_file="res://assets/textures/jumpscares/bonnie/0020.png"
+dest_files=[ "res://.import/0020.png-5eb4cc08380866c975a88326b3a7f3f1.res" ]
+
+[params]
+
+atlas_file="res://assets/textures/jumpscares/atlas/bonnieAtlas2.png"
+import_mode=0
+crop_to_region=false
+trim_alpha_border_from_region=true

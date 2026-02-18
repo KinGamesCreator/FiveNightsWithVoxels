@@ -1,0 +1,20 @@
+[remap]
+
+importer="wavefront_obj"
+type="Mesh"
+path="res://.import/ClockA11.obj-bdff988b5fea70d0f6393bd6dcb6069e.mesh"
+
+[deps]
+
+files=[ "res://.import/ClockA11.obj-bdff988b5fea70d0f6393bd6dcb6069e.mesh" ]
+
+source_file="res://assets/models/office/ClockA11.obj"
+dest_files=[ "res://.import/ClockA11.obj-bdff988b5fea70d0f6393bd6dcb6069e.mesh", "res://.import/ClockA11.obj-bdff988b5fea70d0f6393bd6dcb6069e.mesh" ]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3( 1, 1, 1 )
+offset_mesh=Vector3( 0, 0, 0 )
+octahedral_compression=true
+optimize_mesh_flags=4286

@@ -1,0 +1,1295 @@
+[gd_scene load_steps=90 format=2]
+
+[ext_resource path="res://scenes/menu/Menu.gd" type="Script" id=1]
+[ext_resource path="res://scenes/game/customNight.gd" type="Script" id=2]
+[ext_resource path="res://assets/fonts/monogram-extended.ttf" type="DynamicFontData" id=3]
+[ext_resource path="res://assets/textures/minimap/static/frame_3_delay-0.01s.png" type="Texture" id=4]
+[ext_resource path="res://assets/resources/resizedButton.gd" type="Script" id=5]
+[ext_resource path="res://assets/resources/resizedLabel.gd" type="Script" id=6]
+[ext_resource path="res://assets/textures/minimap/static/frame_6_delay-0.01s.png" type="Texture" id=7]
+[ext_resource path="res://assets/textures/minimap/static/frame_1_delay-0.01s.png" type="Texture" id=8]
+[ext_resource path="res://assets/textures/minimap/static/frame_0_delay-0.01s.png" type="Texture" id=9]
+[ext_resource path="res://assets/textures/minimap/static/frame_4_delay-0.01s.png" type="Texture" id=10]
+[ext_resource path="res://assets/textures/minimap/static/frame_2_delay-0.01s.png" type="Texture" id=11]
+[ext_resource path="res://assets/textures/minimap/static/frame_5_delay-0.01s.png" type="Texture" id=12]
+[ext_resource path="res://assets/textures/menu/MENU2.png" type="Texture" id=13]
+[ext_resource path="res://assets/textures/menu/MENU1.png" type="Texture" id=14]
+[ext_resource path="res://assets/textures/menu/title.png" type="Texture" id=15]
+[ext_resource path="res://assets/textures/customNight/customChica.tres" type="Texture" id=16]
+[ext_resource path="res://assets/textures/customNight/customBonnie.tres" type="Texture" id=17]
+[ext_resource path="res://assets/sonidos/menu_option.ogg" type="AudioStream" id=18]
+[ext_resource path="res://assets/sonidos/menu_ambience.ogg" type="AudioStream" id=19]
+[ext_resource path="res://assets/textures/customNight/customFoxy.tres" type="Texture" id=20]
+[ext_resource path="res://assets/textures/customNight/customFreddy.tres" type="Texture" id=21]
+[ext_resource path="res://assets/textures/menu/shop/FanIcon.png" type="Texture" id=22]
+[ext_resource path="res://assets/textures/menu/shop/BinnieToyIcon.png" type="Texture" id=23]
+[ext_resource path="res://assets/textures/menu/skip/0009.png" type="Texture" id=24]
+[ext_resource path="res://assets/textures/menu/skip/0006.png" type="Texture" id=25]
+[ext_resource path="res://assets/textures/menu/skip/0013.png" type="Texture" id=26]
+[ext_resource path="res://assets/textures/menu/skip/0001.png" type="Texture" id=27]
+[ext_resource path="res://assets/textures/menu/skip/0007.png" type="Texture" id=28]
+[ext_resource path="res://assets/textures/menu/skip/0008.png" type="Texture" id=29]
+[ext_resource path="res://assets/textures/menu/skip/0015.png" type="Texture" id=30]
+[ext_resource path="res://assets/textures/menu/skip/0003.png" type="Texture" id=31]
+[ext_resource path="res://assets/textures/menu/skip/0019.png" type="Texture" id=32]
+[ext_resource path="res://assets/textures/menu/skip/0010.png" type="Texture" id=33]
+[ext_resource path="res://assets/textures/menu/skip/0014.png" type="Texture" id=34]
+[ext_resource path="res://assets/textures/menu/skip/0004.png" type="Texture" id=35]
+[ext_resource path="res://assets/textures/menu/skip/0016.png" type="Texture" id=36]
+[ext_resource path="res://assets/textures/menu/skip/0011.png" type="Texture" id=37]
+[ext_resource path="res://assets/textures/menu/skip/0012.png" type="Texture" id=38]
+[ext_resource path="res://assets/textures/menu/skip/0017.png" type="Texture" id=39]
+[ext_resource path="res://assets/textures/menu/skip/0005.png" type="Texture" id=40]
+[ext_resource path="res://assets/textures/menu/skip/0002.png" type="Texture" id=41]
+[ext_resource path="res://assets/textures/menu/skip/0018.png" type="Texture" id=42]
+[ext_resource path="res://assets/textures/menu/skip/0020.png" type="Texture" id=43]
+[ext_resource path="res://assets/textures/menu/shop/clockIcon.png" type="Texture" id=44]
+[ext_resource path="res://assets/textures/menu/shop/energyIcon.png" type="Texture" id=45]
+[ext_resource path="res://assets/textures/menu/shop/questionIcon.png" type="Texture" id=46]
+[ext_resource path="res://scenes/menu/itemShop.gd" type="Script" id=47]
+[ext_resource path="res://scenes/menu/itemButton.gd" type="Script" id=48]
+[ext_resource path="res://scenes/menu/shop.gd" type="Script" id=49]
+[ext_resource path="res://assets/textures/menu/shopIcon.png" type="Texture" id=50]
+[ext_resource path="res://assets/sonidos/menu_selection.ogg" type="AudioStream" id=51]
+
+[sub_resource type="AnimatedTexture" id=1]
+flags = 4
+frames = 2
+fps = 24.0
+frame_0/texture = ExtResource( 14 )
+frame_0/delay_sec = 5.0
+frame_1/texture = ExtResource( 13 )
+frame_1/delay_sec = 0.05
+
+[sub_resource type="AnimatedTexture" id=2]
+flags = 4
+frames = 7
+fps = 30.0
+frame_0/texture = ExtResource( 9 )
+frame_1/texture = ExtResource( 8 )
+frame_1/delay_sec = 0.0
+frame_2/texture = ExtResource( 11 )
+frame_2/delay_sec = 0.0
+frame_3/texture = ExtResource( 4 )
+frame_3/delay_sec = 0.0
+frame_4/texture = ExtResource( 10 )
+frame_4/delay_sec = 0.0
+frame_5/texture = ExtResource( 12 )
+frame_5/delay_sec = 0.0
+frame_6/texture = ExtResource( 7 )
+frame_6/delay_sec = 0.0
+
+[sub_resource type="DynamicFont" id=3]
+size = 150
+font_data = ExtResource( 3 )
+
+[sub_resource type="DynamicFont" id=4]
+size = 150
+font_data = ExtResource( 3 )
+
+[sub_resource type="DynamicFont" id=5]
+size = 50
+font_data = ExtResource( 3 )
+
+[sub_resource type="DynamicFont" id=6]
+size = 150
+font_data = ExtResource( 3 )
+
+[sub_resource type="DynamicFont" id=7]
+size = 150
+font_data = ExtResource( 3 )
+
+[sub_resource type="Animation" id=51]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=52]
+resource_name = "titilear"
+length = 2.0
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1, 2 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 0.298039 ), Color( 1, 1, 1, 1 ) ]
+}
+
+[sub_resource type="AnimatedTexture" id=38]
+flags = 4
+frames = 20
+oneshot = true
+fps = 24.0
+frame_0/texture = ExtResource( 27 )
+frame_1/texture = ExtResource( 41 )
+frame_1/delay_sec = 0.0
+frame_2/texture = ExtResource( 31 )
+frame_2/delay_sec = 0.0
+frame_3/texture = ExtResource( 35 )
+frame_3/delay_sec = 0.0
+frame_4/texture = ExtResource( 40 )
+frame_4/delay_sec = 0.0
+frame_5/texture = ExtResource( 25 )
+frame_5/delay_sec = 0.0
+frame_6/texture = ExtResource( 28 )
+frame_6/delay_sec = 0.0
+frame_7/texture = ExtResource( 29 )
+frame_7/delay_sec = 0.0
+frame_8/texture = ExtResource( 24 )
+frame_8/delay_sec = 0.0
+frame_9/texture = ExtResource( 33 )
+frame_9/delay_sec = 0.0
+frame_10/texture = ExtResource( 37 )
+frame_10/delay_sec = 0.0
+frame_11/texture = ExtResource( 38 )
+frame_11/delay_sec = 0.0
+frame_12/texture = ExtResource( 26 )
+frame_12/delay_sec = 0.0
+frame_13/texture = ExtResource( 34 )
+frame_13/delay_sec = 0.0
+frame_14/texture = ExtResource( 30 )
+frame_14/delay_sec = 0.0
+frame_15/texture = ExtResource( 36 )
+frame_15/delay_sec = 0.0
+frame_16/texture = ExtResource( 39 )
+frame_16/delay_sec = 0.0
+frame_17/texture = ExtResource( 42 )
+frame_17/delay_sec = 0.0
+frame_18/texture = ExtResource( 32 )
+frame_18/delay_sec = 0.0
+frame_19/texture = ExtResource( 43 )
+frame_19/delay_sec = 0.0
+
+[sub_resource type="DynamicFont" id=10]
+size = 50
+font_data = ExtResource( 3 )
+
+[sub_resource type="StyleBoxFlat" id=17]
+bg_color = Color( 0, 0, 0, 1 )
+
+[sub_resource type="DynamicFont" id=18]
+size = 100
+font_data = ExtResource( 3 )
+
+[sub_resource type="DynamicFont" id=19]
+size = 100
+font_data = ExtResource( 3 )
+
+[sub_resource type="DynamicFont" id=20]
+size = 100
+font_data = ExtResource( 3 )
+
+[sub_resource type="DynamicFont" id=21]
+size = 50
+font_data = ExtResource( 3 )
+
+[sub_resource type="DynamicFont" id=22]
+size = 100
+font_data = ExtResource( 3 )
+
+[sub_resource type="DynamicFont" id=23]
+size = 100
+font_data = ExtResource( 3 )
+
+[sub_resource type="DynamicFont" id=24]
+size = 50
+font_data = ExtResource( 3 )
+
+[sub_resource type="DynamicFont" id=25]
+size = 100
+font_data = ExtResource( 3 )
+
+[sub_resource type="DynamicFont" id=26]
+size = 100
+font_data = ExtResource( 3 )
+
+[sub_resource type="DynamicFont" id=27]
+size = 50
+font_data = ExtResource( 3 )
+
+[sub_resource type="DynamicFont" id=28]
+size = 100
+font_data = ExtResource( 3 )
+
+[sub_resource type="DynamicFont" id=29]
+size = 100
+font_data = ExtResource( 3 )
+
+[sub_resource type="DynamicFont" id=30]
+size = 50
+font_data = ExtResource( 3 )
+
+[sub_resource type="DynamicFont" id=31]
+size = 100
+font_data = ExtResource( 3 )
+
+[sub_resource type="DynamicFont" id=32]
+size = 100
+font_data = ExtResource( 3 )
+
+[sub_resource type="StyleBoxFlat" id=39]
+bg_color = Color( 0, 0, 0, 1 )
+
+[sub_resource type="DynamicFont" id=40]
+size = 130
+font_data = ExtResource( 3 )
+
+[sub_resource type="DynamicFont" id=41]
+size = 80
+font_data = ExtResource( 3 )
+
+[sub_resource type="DynamicFont" id=42]
+size = 50
+font_data = ExtResource( 3 )
+
+[sub_resource type="StyleBoxFlat" id=46]
+bg_color = Color( 0.54902, 0.196078, 0.196078, 1 )
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color( 0.784314, 0.196078, 0.196078, 1 )
+
+[sub_resource type="StyleBoxFlat" id=47]
+bg_color = Color( 0.54902, 0.196078, 0.196078, 1 )
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color( 0.784314, 0.196078, 0.196078, 1 )
+
+[sub_resource type="StyleBoxFlat" id=48]
+bg_color = Color( 0.54902, 0.196078, 0.196078, 1 )
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color( 0.784314, 0.196078, 0.196078, 1 )
+
+[sub_resource type="StyleBoxFlat" id=49]
+bg_color = Color( 0.54902, 0.196078, 0.196078, 1 )
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color( 0.784314, 0.196078, 0.196078, 1 )
+
+[sub_resource type="StyleBoxFlat" id=50]
+bg_color = Color( 0.54902, 0.196078, 0.196078, 1 )
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color( 0.784314, 0.196078, 0.196078, 1 )
+
+[sub_resource type="DynamicFont" id=44]
+size = 60
+font_data = ExtResource( 3 )
+
+[sub_resource type="DynamicFont" id=45]
+size = 60
+font_data = ExtResource( 3 )
+
+[node name="Control" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Menu" type="Control" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource( 1 )
+
+[node name="initial" type="Control" parent="Menu"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="ColorRect" type="ColorRect" parent="Menu/initial"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+color = Color( 0, 0, 0, 1 )
+
+[node name="TextureRect" type="TextureRect" parent="Menu/initial"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = SubResource( 1 )
+expand = true
+stretch_mode = 7
+
+[node name="menustatic" type="TextureRect" parent="Menu/initial"]
+modulate = Color( 1, 1, 1, 0.117647 )
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = SubResource( 2 )
+expand = true
+stretch_mode = 7
+
+[node name="gameName" type="TextureRect" parent="Menu/initial"]
+anchor_left = 0.0333333
+anchor_top = 0.0592593
+anchor_right = 0.1625
+anchor_bottom = 0.338889
+texture = ExtResource( 15 )
+expand = true
+stretch_mode = 6
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="bnt_new_game" type="Button" parent="Menu/initial"]
+anchor_left = 0.034375
+anchor_top = 0.389815
+anchor_right = 0.301042
+anchor_bottom = 0.509259
+rect_pivot_offset = Vector2( 248, 272 )
+focus_mode = 0
+custom_fonts/font = SubResource( 3 )
+enabled_focus_mode = 0
+text = "New Game"
+flat = true
+align = 0
+script = ExtResource( 5 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="btn_continue" type="Button" parent="Menu/initial"]
+anchor_left = 0.034375
+anchor_top = 0.515741
+anchor_right = 0.3
+anchor_bottom = 0.635185
+rect_pivot_offset = Vector2( 248, 272 )
+focus_mode = 0
+custom_fonts/font = SubResource( 4 )
+disabled = true
+enabled_focus_mode = 0
+text = "Continue"
+flat = true
+align = 0
+script = ExtResource( 5 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="Label" type="Label" parent="Menu/initial/btn_continue"]
+anchor_top = 0.868217
+anchor_right = 0.875
+anchor_bottom = 1.24031
+custom_colors/font_color = Color( 0.596078, 0.596078, 0.596078, 1 )
+custom_fonts/font = SubResource( 5 )
+text = "(Night 1)"
+script = ExtResource( 6 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="btn_extra_night" type="Button" parent="Menu/initial"]
+anchor_left = 0.034375
+anchor_top = 0.656481
+anchor_right = 0.303125
+anchor_bottom = 0.775926
+rect_pivot_offset = Vector2( 248, 272 )
+focus_mode = 0
+custom_fonts/font = SubResource( 6 )
+disabled = true
+enabled_focus_mode = 0
+text = "6th Night"
+flat = true
+align = 0
+script = ExtResource( 5 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="btn_custom_night" type="Button" parent="Menu/initial"]
+anchor_left = 0.034375
+anchor_top = 0.775
+anchor_right = 0.390625
+anchor_bottom = 0.894444
+rect_pivot_offset = Vector2( 248, 272 )
+focus_mode = 0
+custom_fonts/font = SubResource( 7 )
+disabled = true
+enabled_focus_mode = 0
+text = "Custom Night"
+flat = true
+align = 0
+script = ExtResource( 5 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="btn_shop" type="TextureButton" parent="Menu/initial"]
+anchor_left = 0.829167
+anchor_top = 0.140741
+anchor_right = 0.983333
+anchor_bottom = 0.251852
+texture_normal = ExtResource( 50 )
+texture_pressed = ExtResource( 50 )
+texture_hover = ExtResource( 50 )
+texture_disabled = ExtResource( 50 )
+texture_focused = ExtResource( 50 )
+expand = true
+stretch_mode = 5
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Menu/initial/btn_shop"]
+anims/RESET = SubResource( 51 )
+anims/titilear = SubResource( 52 )
+
+[node name="AspectRatioContainer" type="AspectRatioContainer" parent="Menu/initial"]
+visible = false
+anchor_left = 0.645833
+anchor_top = 0.562963
+anchor_right = 1.0
+anchor_bottom = 1.0
+ratio = 1.55
+alignment_horizontal = 2
+alignment_vertical = 2
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="TextureRect" type="TextureRect" parent="Menu/initial/AspectRatioContainer"]
+margin_top = 33.2899
+margin_right = 680.001
+margin_bottom = 472.0
+texture = SubResource( 38 )
+expand = true
+
+[node name="skip_nights" type="Button" parent="Menu/initial/AspectRatioContainer/TextureRect"]
+anchor_left = 0.185841
+anchor_top = 0.450941
+anchor_right = 0.601771
+anchor_bottom = 0.684127
+margin_right = 6.10352e-05
+focus_mode = 0
+enabled_focus_mode = 0
+flat = true
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="ResizeLabel" type="Label" parent="Menu/initial"]
+anchor_left = 0.727083
+anchor_top = 0.0222222
+anchor_right = 0.985937
+anchor_bottom = 0.102778
+custom_fonts/font = SubResource( 10 )
+text = "@KinGamesCreator
+V1.4.0 - 2026"
+align = 2
+script = ExtResource( 6 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="skip_timer" type="Timer" parent="Menu/initial"]
+wait_time = 5.0
+one_shot = true
+autostart = true
+
+[node name="Timer" type="Timer" parent="Menu/initial"]
+wait_time = 4.0
+one_shot = true
+
+[node name="customNight" type="Panel" parent="Menu"]
+visible = false
+anchor_right = 1.0
+anchor_bottom = 1.0
+custom_styles/panel = SubResource( 17 )
+script = ExtResource( 2 )
+
+[node name="menustatic2" type="TextureRect" parent="Menu/customNight"]
+modulate = Color( 1, 1, 1, 0.117647 )
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = SubResource( 2 )
+expand = true
+stretch_mode = 7
+
+[node name="Label" type="Label" parent="Menu/customNight"]
+anchor_top = 0.0592593
+anchor_right = 1.0
+anchor_bottom = 0.177778
+custom_fonts/font = SubResource( 18 )
+text = "CUSTOM NIGHT"
+align = 1
+valign = 1
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="bonnie" type="AspectRatioContainer" parent="Menu/customNight"]
+anchor_left = 0.0416667
+anchor_top = 0.237037
+anchor_right = 0.2625
+anchor_bottom = 0.62963
+margin_right = 3.05176e-05
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="ColorRect" type="ColorRect" parent="Menu/customNight/bonnie"]
+margin_top = 0.000259399
+margin_right = 424.0
+margin_bottom = 424.0
+
+[node name="ColorRect" type="ColorRect" parent="Menu/customNight/bonnie/ColorRect"]
+anchor_left = 0.0188679
+anchor_top = 0.0188679
+anchor_right = 0.981132
+anchor_bottom = 0.981132
+color = Color( 0, 0, 0, 1 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="TextureRect" type="TextureRect" parent="Menu/customNight/bonnie/ColorRect/ColorRect"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource( 17 )
+expand = true
+
+[node name="chica" type="AspectRatioContainer" parent="Menu/customNight"]
+anchor_left = 0.275
+anchor_top = 0.237037
+anchor_right = 0.495833
+anchor_bottom = 0.62963
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="ColorRect" type="ColorRect" parent="Menu/customNight/chica"]
+margin_top = 0.000534058
+margin_right = 423.999
+margin_bottom = 424.0
+
+[node name="ColorRect" type="ColorRect" parent="Menu/customNight/chica/ColorRect"]
+anchor_left = 0.0188679
+anchor_top = 0.0188679
+anchor_right = 0.981132
+anchor_bottom = 0.981132
+color = Color( 0, 0, 0, 1 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="TextureRect" type="TextureRect" parent="Menu/customNight/chica/ColorRect/ColorRect"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource( 16 )
+expand = true
+
+[node name="foxy" type="AspectRatioContainer" parent="Menu/customNight"]
+anchor_left = 0.508333
+anchor_top = 0.237037
+anchor_right = 0.729167
+anchor_bottom = 0.62963
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="ColorRect" type="ColorRect" parent="Menu/customNight/foxy"]
+margin_left = 0.00038147
+margin_right = 424.001
+margin_bottom = 424.0
+
+[node name="ColorRect" type="ColorRect" parent="Menu/customNight/foxy/ColorRect"]
+anchor_left = 0.0188679
+anchor_top = 0.0188679
+anchor_right = 0.981132
+anchor_bottom = 0.981132
+color = Color( 0, 0, 0, 1 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="TextureRect" type="TextureRect" parent="Menu/customNight/foxy/ColorRect/ColorRect"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource( 20 )
+expand = true
+
+[node name="freddy" type="AspectRatioContainer" parent="Menu/customNight"]
+anchor_left = 0.741667
+anchor_top = 0.237037
+anchor_right = 0.9625
+anchor_bottom = 0.62963
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="ColorRect" type="ColorRect" parent="Menu/customNight/freddy"]
+margin_top = 0.000534058
+margin_right = 423.999
+margin_bottom = 424.0
+
+[node name="ColorRect" type="ColorRect" parent="Menu/customNight/freddy/ColorRect"]
+anchor_left = 0.0188679
+anchor_top = 0.0188679
+anchor_right = 0.981132
+anchor_bottom = 0.981132
+color = Color( 0, 0, 0, 1 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="TextureRect" type="TextureRect" parent="Menu/customNight/freddy/ColorRect/ColorRect"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource( 21 )
+expand = true
+
+[node name="bonnie_rest" type="Button" parent="Menu/customNight"]
+anchor_left = 0.0416667
+anchor_top = 0.696296
+anchor_right = 0.15
+anchor_bottom = 0.777778
+focus_mode = 0
+custom_fonts/font = SubResource( 19 )
+enabled_focus_mode = 0
+text = "-"
+script = ExtResource( 5 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="bonnie_sum" type="Button" parent="Menu/customNight"]
+anchor_left = 0.154167
+anchor_top = 0.696296
+anchor_right = 0.2625
+anchor_bottom = 0.777778
+margin_right = 3.05176e-05
+focus_mode = 0
+custom_fonts/font = SubResource( 20 )
+enabled_focus_mode = 0
+text = "+"
+script = ExtResource( 5 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="bonnie_text" type="Label" parent="Menu/customNight"]
+anchor_left = 0.0416667
+anchor_top = 0.637037
+anchor_right = 0.2625
+anchor_bottom = 0.688889
+margin_right = 3.05176e-05
+custom_fonts/font = SubResource( 21 )
+text = "IA: 2"
+align = 1
+valign = 1
+script = ExtResource( 6 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="chica_rest" type="Button" parent="Menu/customNight"]
+anchor_left = 0.275
+anchor_top = 0.696296
+anchor_right = 0.383333
+anchor_bottom = 0.777778
+focus_mode = 0
+custom_fonts/font = SubResource( 22 )
+enabled_focus_mode = 0
+text = "-"
+script = ExtResource( 5 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="chica_sum" type="Button" parent="Menu/customNight"]
+anchor_left = 0.3875
+anchor_top = 0.696296
+anchor_right = 0.495833
+anchor_bottom = 0.777778
+focus_mode = 0
+custom_fonts/font = SubResource( 23 )
+enabled_focus_mode = 0
+text = "+"
+script = ExtResource( 5 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="chica_text" type="Label" parent="Menu/customNight"]
+anchor_left = 0.275
+anchor_top = 0.637037
+anchor_right = 0.495833
+anchor_bottom = 0.688889
+custom_fonts/font = SubResource( 24 )
+text = "IA: 2"
+align = 1
+valign = 1
+script = ExtResource( 6 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="foxy_rest" type="Button" parent="Menu/customNight"]
+anchor_left = 0.508333
+anchor_top = 0.696296
+anchor_right = 0.616667
+anchor_bottom = 0.777778
+focus_mode = 0
+custom_fonts/font = SubResource( 25 )
+enabled_focus_mode = 0
+text = "-"
+script = ExtResource( 5 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="foxy_sum" type="Button" parent="Menu/customNight"]
+anchor_left = 0.620833
+anchor_top = 0.696296
+anchor_right = 0.729167
+anchor_bottom = 0.777778
+focus_mode = 0
+custom_fonts/font = SubResource( 26 )
+enabled_focus_mode = 0
+text = "+"
+script = ExtResource( 5 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="foxy_text" type="Label" parent="Menu/customNight"]
+anchor_left = 0.508333
+anchor_top = 0.637037
+anchor_right = 0.729167
+anchor_bottom = 0.688889
+custom_fonts/font = SubResource( 27 )
+text = "IA: 2"
+align = 1
+valign = 1
+script = ExtResource( 6 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="freddy_rest" type="Button" parent="Menu/customNight"]
+anchor_left = 0.741667
+anchor_top = 0.696296
+anchor_right = 0.85
+anchor_bottom = 0.777778
+focus_mode = 0
+custom_fonts/font = SubResource( 28 )
+enabled_focus_mode = 0
+text = "-"
+script = ExtResource( 5 )
+
+[node name="freddy_sum" type="Button" parent="Menu/customNight"]
+anchor_left = 0.854167
+anchor_top = 0.696296
+anchor_right = 0.9625
+anchor_bottom = 0.777778
+focus_mode = 0
+custom_fonts/font = SubResource( 29 )
+enabled_focus_mode = 0
+text = "+"
+script = ExtResource( 5 )
+
+[node name="freddy_text" type="Label" parent="Menu/customNight"]
+anchor_left = 0.741667
+anchor_top = 0.637037
+anchor_right = 0.9625
+anchor_bottom = 0.688889
+custom_fonts/font = SubResource( 30 )
+text = "IA: 2"
+align = 1
+valign = 1
+script = ExtResource( 6 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="return" type="Button" parent="Menu/customNight"]
+anchor_left = 0.0333333
+anchor_top = 0.82963
+anchor_right = 0.2
+anchor_bottom = 0.948148
+focus_mode = 0
+custom_fonts/font = SubResource( 31 )
+enabled_focus_mode = 0
+text = "RETURN"
+flat = true
+script = ExtResource( 5 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="play" type="Button" parent="Menu/customNight"]
+anchor_left = 0.8
+anchor_top = 0.82963
+anchor_right = 0.966667
+anchor_bottom = 0.948148
+focus_mode = 0
+custom_fonts/font = SubResource( 32 )
+enabled_focus_mode = 0
+text = "PLAY"
+flat = true
+script = ExtResource( 5 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="shop" type="Panel" parent="Menu"]
+visible = false
+anchor_right = 1.0
+anchor_bottom = 1.0
+custom_styles/panel = SubResource( 39 )
+script = ExtResource( 49 )
+
+[node name="menustatic2" type="TextureRect" parent="Menu/shop"]
+modulate = Color( 1, 1, 1, 0.117647 )
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = SubResource( 2 )
+expand = true
+stretch_mode = 7
+
+[node name="ResizeLabel2" type="Label" parent="Menu/shop"]
+anchor_left = 0.0333333
+anchor_top = 0.0592593
+anchor_right = 0.966667
+anchor_bottom = 0.177778
+custom_colors/font_color = Color( 0.890196, 0.878431, 0, 1 )
+custom_fonts/font = SubResource( 40 )
+text = "- SHOP -"
+align = 1
+valign = 1
+script = ExtResource( 6 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="coins" type="Label" parent="Menu/shop"]
+anchor_left = 0.0333333
+anchor_top = 0.0592593
+anchor_right = 0.167187
+anchor_bottom = 0.177778
+custom_fonts/font = SubResource( 41 )
+text = "COINS: 0"
+align = 1
+valign = 1
+script = ExtResource( 6 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Menu/shop"]
+anchor_left = 0.0291667
+anchor_top = 0.207407
+anchor_right = 0.966667
+anchor_bottom = 0.607407
+custom_constants/separation = 20
+alignment = 1
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="item1" type="AspectRatioContainer" parent="Menu/shop/HBoxContainer"]
+margin_right = 344.0
+margin_bottom = 431.0
+rect_min_size = Vector2( 280, 352 )
+size_flags_horizontal = 3
+ratio = 0.7954
+
+[node name="Panel" type="Panel" parent="Menu/shop/HBoxContainer/item1"]
+margin_left = 0.591293
+margin_right = 343.409
+margin_bottom = 431.0
+rect_min_size = Vector2( 280, 352 )
+
+[node name="toy2" type="AspectRatioContainer" parent="Menu/shop/HBoxContainer/item1/Panel"]
+anchor_right = 1.0
+anchor_bottom = 0.818126
+rect_min_size = Vector2( 280, 288 )
+mouse_filter = 1
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="ColorRect" type="ColorRect" parent="Menu/shop/HBoxContainer/item1/Panel/toy2"]
+margin_top = 4.89746
+margin_right = 342.817
+margin_bottom = 347.715
+mouse_filter = 1
+
+[node name="ColorRect" type="ColorRect" parent="Menu/shop/HBoxContainer/item1/Panel/toy2/ColorRect"]
+anchor_left = 0.0188679
+anchor_top = 0.0188679
+anchor_right = 0.981132
+anchor_bottom = 0.981132
+mouse_filter = 1
+color = Color( 0, 0, 0, 1 )
+
+[node name="TextureRect" type="TextureRect" parent="Menu/shop/HBoxContainer/item1/Panel/toy2/ColorRect/ColorRect"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource( 22 )
+expand = true
+script = ExtResource( 47 )
+help_text = "FAN: You get an extra coin every night."
+
+[node name="ResizeButton3" type="Button" parent="Menu/shop/HBoxContainer/item1/Panel"]
+anchor_top = 0.852214
+anchor_right = 1.0
+anchor_bottom = 1.0
+rect_min_size = Vector2( 280, 0 )
+focus_mode = 0
+custom_colors/font_color = Color( 0.952941, 0.937255, 0, 1 )
+custom_colors/font_color_hover = Color( 0.952941, 0.937255, 0, 1 )
+custom_fonts/font = SubResource( 42 )
+custom_styles/hover = SubResource( 46 )
+custom_styles/pressed = SubResource( 46 )
+custom_styles/focus = SubResource( 46 )
+custom_styles/disabled = SubResource( 46 )
+custom_styles/normal = SubResource( 46 )
+enabled_focus_mode = 0
+text = "BUY 2$"
+script = ExtResource( 48 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+prize = 2
+
+[node name="item2" type="AspectRatioContainer" parent="Menu/shop/HBoxContainer"]
+margin_left = 364.0
+margin_right = 708.0
+margin_bottom = 431.0
+rect_min_size = Vector2( 280, 352 )
+size_flags_horizontal = 3
+ratio = 0.7954
+
+[node name="Panel" type="Panel" parent="Menu/shop/HBoxContainer/item2"]
+margin_left = 0.591293
+margin_right = 343.409
+margin_bottom = 431.0
+rect_min_size = Vector2( 280, 352 )
+
+[node name="toy2" type="AspectRatioContainer" parent="Menu/shop/HBoxContainer/item2/Panel"]
+anchor_right = 1.0
+anchor_bottom = 0.818126
+rect_min_size = Vector2( 280, 288 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="ColorRect" type="ColorRect" parent="Menu/shop/HBoxContainer/item2/Panel/toy2"]
+margin_top = 4.89746
+margin_right = 342.817
+margin_bottom = 347.715
+
+[node name="ColorRect" type="ColorRect" parent="Menu/shop/HBoxContainer/item2/Panel/toy2/ColorRect"]
+anchor_left = 0.0188679
+anchor_top = 0.0188679
+anchor_right = 0.981132
+anchor_bottom = 0.981132
+color = Color( 0, 0, 0, 1 )
+
+[node name="TextureRect" type="TextureRect" parent="Menu/shop/HBoxContainer/item2/Panel/toy2/ColorRect/ColorRect"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource( 23 )
+expand = true
+script = ExtResource( 47 )
+help_text = "BINNI TOY: You get two extra coins every night, but Binni is out of control."
+
+[node name="ResizeButton4" type="Button" parent="Menu/shop/HBoxContainer/item2/Panel"]
+anchor_top = 0.851852
+anchor_right = 1.00113
+anchor_bottom = 1.0
+rect_min_size = Vector2( 280, 0 )
+focus_mode = 0
+custom_colors/font_color = Color( 0.952941, 0.937255, 0, 1 )
+custom_colors/font_color_hover = Color( 0.952941, 0.937255, 0, 1 )
+custom_fonts/font = SubResource( 42 )
+custom_styles/hover = SubResource( 47 )
+custom_styles/pressed = SubResource( 47 )
+custom_styles/focus = SubResource( 47 )
+custom_styles/disabled = SubResource( 47 )
+custom_styles/normal = SubResource( 47 )
+enabled_focus_mode = 0
+text = "BUY 2$"
+script = ExtResource( 48 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+item = "binnitoy"
+prize = 5
+
+[node name="item3" type="AspectRatioContainer" parent="Menu/shop/HBoxContainer"]
+margin_left = 728.0
+margin_right = 1072.0
+margin_bottom = 431.0
+rect_min_size = Vector2( 280, 352 )
+size_flags_horizontal = 3
+ratio = 0.7954
+
+[node name="Panel" type="Panel" parent="Menu/shop/HBoxContainer/item3"]
+margin_left = 0.591293
+margin_right = 343.409
+margin_bottom = 431.0
+rect_min_size = Vector2( 280, 352 )
+
+[node name="toy2" type="AspectRatioContainer" parent="Menu/shop/HBoxContainer/item3/Panel"]
+anchor_right = 1.0
+anchor_bottom = 0.818126
+rect_min_size = Vector2( 280, 288 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="ColorRect" type="ColorRect" parent="Menu/shop/HBoxContainer/item3/Panel/toy2"]
+margin_top = 4.89746
+margin_right = 342.817
+margin_bottom = 347.715
+
+[node name="ColorRect" type="ColorRect" parent="Menu/shop/HBoxContainer/item3/Panel/toy2/ColorRect"]
+anchor_left = 0.0188679
+anchor_top = 0.0188679
+anchor_right = 0.981132
+anchor_bottom = 0.981132
+color = Color( 0, 0, 0, 1 )
+
+[node name="TextureRect" type="TextureRect" parent="Menu/shop/HBoxContainer/item3/Panel/toy2/ColorRect/ColorRect"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource( 44 )
+expand = true
+script = ExtResource( 47 )
+help_text = "PIZZA CLOCK: The nights will be shorter."
+
+[node name="ResizeButton5" type="Button" parent="Menu/shop/HBoxContainer/item3/Panel"]
+anchor_top = 0.851852
+anchor_right = 1.00113
+anchor_bottom = 1.0
+rect_min_size = Vector2( 280, 0 )
+focus_mode = 0
+custom_colors/font_color = Color( 0.952941, 0.937255, 0, 1 )
+custom_colors/font_color_hover = Color( 0.952941, 0.937255, 0, 1 )
+custom_fonts/font = SubResource( 42 )
+custom_styles/hover = SubResource( 48 )
+custom_styles/pressed = SubResource( 48 )
+custom_styles/focus = SubResource( 48 )
+custom_styles/disabled = SubResource( 48 )
+custom_styles/normal = SubResource( 48 )
+enabled_focus_mode = 0
+text = "BUY 2$"
+script = ExtResource( 48 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+item = "clock"
+prize = 10
+
+[node name="item4" type="AspectRatioContainer" parent="Menu/shop/HBoxContainer"]
+margin_left = 1092.0
+margin_right = 1436.0
+margin_bottom = 431.0
+rect_min_size = Vector2( 280, 352 )
+size_flags_horizontal = 3
+ratio = 0.7954
+
+[node name="Panel" type="Panel" parent="Menu/shop/HBoxContainer/item4"]
+margin_left = 0.591293
+margin_right = 343.409
+margin_bottom = 431.0
+rect_min_size = Vector2( 280, 352 )
+
+[node name="toy2" type="AspectRatioContainer" parent="Menu/shop/HBoxContainer/item4/Panel"]
+anchor_right = 1.0
+anchor_bottom = 0.818126
+rect_min_size = Vector2( 280, 288 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="ColorRect" type="ColorRect" parent="Menu/shop/HBoxContainer/item4/Panel/toy2"]
+margin_top = 4.89746
+margin_right = 342.817
+margin_bottom = 347.715
+
+[node name="ColorRect" type="ColorRect" parent="Menu/shop/HBoxContainer/item4/Panel/toy2/ColorRect"]
+anchor_left = 0.0188679
+anchor_top = 0.0188679
+anchor_right = 0.981132
+anchor_bottom = 0.981132
+color = Color( 0, 0, 0, 1 )
+
+[node name="TextureRect" type="TextureRect" parent="Menu/shop/HBoxContainer/item4/Panel/toy2/ColorRect/ColorRect"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource( 45 )
+expand = true
+script = ExtResource( 47 )
+help_text = "ENERGY GENERATOR: Infinite energy."
+
+[node name="ResizeButton6" type="Button" parent="Menu/shop/HBoxContainer/item4/Panel"]
+anchor_top = 0.851852
+anchor_right = 1.00113
+anchor_bottom = 1.0
+rect_min_size = Vector2( 280, 0 )
+focus_mode = 0
+custom_colors/font_color = Color( 0.952941, 0.937255, 0, 1 )
+custom_colors/font_color_hover = Color( 0.952941, 0.937255, 0, 1 )
+custom_fonts/font = SubResource( 42 )
+custom_styles/hover = SubResource( 49 )
+custom_styles/pressed = SubResource( 49 )
+custom_styles/focus = SubResource( 49 )
+custom_styles/disabled = SubResource( 49 )
+custom_styles/normal = SubResource( 49 )
+enabled_focus_mode = 0
+text = "BUY 2$"
+script = ExtResource( 48 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+item = "generator"
+prize = 15
+
+[node name="item5" type="AspectRatioContainer" parent="Menu/shop/HBoxContainer"]
+margin_left = 1456.0
+margin_right = 1800.0
+margin_bottom = 431.0
+rect_min_size = Vector2( 280, 352 )
+size_flags_horizontal = 3
+ratio = 0.7954
+
+[node name="Panel" type="Panel" parent="Menu/shop/HBoxContainer/item5"]
+margin_left = 0.591293
+margin_right = 343.409
+margin_bottom = 431.0
+rect_min_size = Vector2( 280, 352 )
+
+[node name="toy2" type="AspectRatioContainer" parent="Menu/shop/HBoxContainer/item5/Panel"]
+anchor_right = 1.0
+anchor_bottom = 0.818126
+rect_min_size = Vector2( 280, 288 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="ColorRect" type="ColorRect" parent="Menu/shop/HBoxContainer/item5/Panel/toy2"]
+margin_top = 4.89746
+margin_right = 342.817
+margin_bottom = 347.715
+
+[node name="ColorRect" type="ColorRect" parent="Menu/shop/HBoxContainer/item5/Panel/toy2/ColorRect"]
+anchor_left = 0.0188679
+anchor_top = 0.0188679
+anchor_right = 0.981132
+anchor_bottom = 0.981132
+color = Color( 0, 0, 0, 1 )
+
+[node name="TextureRect" type="TextureRect" parent="Menu/shop/HBoxContainer/item5/Panel/toy2/ColorRect/ColorRect"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource( 46 )
+expand = true
+script = ExtResource( 47 )
+help_text = "¿?¿?¿?¿?"
+
+[node name="ResizeButton7" type="Button" parent="Menu/shop/HBoxContainer/item5/Panel"]
+anchor_top = 0.851852
+anchor_right = 1.00113
+anchor_bottom = 1.0
+rect_min_size = Vector2( 280, 0 )
+focus_mode = 0
+custom_colors/font_color = Color( 0.952941, 0.937255, 0, 1 )
+custom_colors/font_color_hover = Color( 0.952941, 0.937255, 0, 1 )
+custom_fonts/font = SubResource( 42 )
+custom_styles/hover = SubResource( 50 )
+custom_styles/pressed = SubResource( 50 )
+custom_styles/focus = SubResource( 50 )
+custom_styles/disabled = SubResource( 50 )
+custom_styles/normal = SubResource( 50 )
+enabled_focus_mode = 0
+text = "BUY 2$"
+script = ExtResource( 48 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+item = "golden"
+prize = 50
+
+[node name="datatext" type="Label" parent="Menu/shop" groups=["shop_data_item"]]
+anchor_top = 0.651852
+anchor_right = 1.0
+anchor_bottom = 0.82963
+custom_colors/font_color = Color( 0.501961, 1, 0.580392, 1 )
+custom_fonts/font = SubResource( 44 )
+text = "FAN: You get an extra coin every night."
+align = 1
+valign = 1
+script = ExtResource( 6 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="backButton" type="Button" parent="Menu/shop"]
+anchor_left = 0.0333333
+anchor_top = 0.82963
+anchor_right = 0.2
+anchor_bottom = 0.948148
+margin_top = 6.10352e-05
+focus_mode = 0
+custom_fonts/font = SubResource( 45 )
+enabled_focus_mode = 0
+text = "BACK TO MENU"
+flat = true
+script = ExtResource( 5 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="music" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 19 )
+volume_db = 8.0
+autoplay = true
+
+[node name="option" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 18 )
+
+[node name="selection" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 51 )
+
+[connection signal="pressed" from="Menu/initial/bnt_new_game" to="Menu" method="new_game"]
+[connection signal="pressed" from="Menu/initial/btn_continue" to="Menu" method="continue_game"]
+[connection signal="pressed" from="Menu/initial/btn_extra_night" to="Menu" method="six_night"]
+[connection signal="pressed" from="Menu/initial/btn_custom_night" to="Menu" method="custom_night"]
+[connection signal="pressed" from="Menu/initial/btn_shop" to="Menu" method="_on_btn_shop_pressed"]
+[connection signal="pressed" from="Menu/initial/AspectRatioContainer/TextureRect/skip_nights" to="Menu" method="_on_skip_nights_pressed"]
+[connection signal="timeout" from="Menu/initial/skip_timer" to="Menu" method="_on_skip_timer_timeout"]
+[connection signal="pressed" from="Menu/customNight/bonnie_rest" to="Menu/customNight" method="bonnie_rest"]
+[connection signal="pressed" from="Menu/customNight/bonnie_sum" to="Menu/customNight" method="bonnie_sum"]
+[connection signal="pressed" from="Menu/customNight/chica_rest" to="Menu/customNight" method="chica_rest"]
+[connection signal="pressed" from="Menu/customNight/chica_sum" to="Menu/customNight" method="chica_sum"]
+[connection signal="pressed" from="Menu/customNight/foxy_rest" to="Menu/customNight" method="foxy_rest"]
+[connection signal="pressed" from="Menu/customNight/foxy_sum" to="Menu/customNight" method="foxy_sum"]
+[connection signal="pressed" from="Menu/customNight/freddy_rest" to="Menu/customNight" method="freddy_rest"]
+[connection signal="pressed" from="Menu/customNight/freddy_sum" to="Menu/customNight" method="freddy_sum"]
+[connection signal="pressed" from="Menu/customNight/return" to="Menu/customNight" method="returnButton"]
+[connection signal="pressed" from="Menu/customNight/play" to="Menu/customNight" method="startNight"]
+[connection signal="pressed" from="Menu/shop/backButton" to="Menu/shop" method="_on_backButton_pressed"]

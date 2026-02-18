@@ -1,0 +1,20 @@
+[remap]
+
+importer="wavefront_obj"
+type="Mesh"
+path="res://.import/binniToy.obj-86e5583edf5ac1dc9327dda9d0107901.mesh"
+
+[deps]
+
+files=[ "res://.import/binniToy.obj-86e5583edf5ac1dc9327dda9d0107901.mesh" ]
+
+source_file="res://assets/models/office/binniToy.obj"
+dest_files=[ "res://.import/binniToy.obj-86e5583edf5ac1dc9327dda9d0107901.mesh", "res://.import/binniToy.obj-86e5583edf5ac1dc9327dda9d0107901.mesh" ]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3( 1, 1, 1 )
+offset_mesh=Vector3( 0, 0, 0 )
+octahedral_compression=true
+optimize_mesh_flags=4286
